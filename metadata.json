@@ -1,0 +1,5 @@
+{
+  "name": "SmartPlan AI",
+  "description": "An intelligent daily planner that organizes your schedule, todos, and deadlines into an optimized daily timeline using AI. Supports text and image inputs.",
+  "requestFramePermissions": []
+}
